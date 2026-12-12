@@ -1,8 +1,8 @@
 # Martabak Rush
 
 [![bounty](https://make.fun/badge/best-maze-game-20261212-1200.svg)](https://make.fun/bounty/best-maze-game-20261212-1200)
-[![rank](https://make.fun/badge/indrazif/makefun-maze-pip12/rank.svg)](https://make.fun/bounty/best-maze-game-20261212-1200)
-[![reward](https://make.fun/badge/indrazif/makefun-maze-pip12/reward.svg)](https://make.fun/bounty/best-maze-game-20261212-1200)
+[![rank](https://make.fun/badge/best-maze-game-20261212-1200/indrazif/makefun-maze-pip12/rank.svg)](https://make.fun/bounty/best-maze-game-20261212-1200)
+[![reward](https://make.fun/badge/best-maze-game-20261212-1200/indrazif/makefun-maze-pip12/reward.svg)](https://make.fun/bounty/best-maze-game-20261212-1200)
 
 Entry for the make.fun bounty **[Make the best maze game](https://make.fun/bounty/best-maze-game-20261212-1200)**.
 
