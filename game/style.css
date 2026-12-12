@@ -1,0 +1,6 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: #1b1410; color: #f3e6cf; font-family: "Trebuchet MS", Verdana, sans-serif; }
+body { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; }
+#stage { width: min(100vw, 177.78vh - 40px); aspect-ratio: 16 / 9; }
+#screen { width: 100%; height: 100%; display: block; image-rendering: auto; outline: none; border-radius: 6px; box-shadow: 0 10px 40px #000a; cursor: crosshair; }
+#help { margin: 0; font-size: 13px; opacity: 0.75; text-align: center; padding: 0 12px; }
